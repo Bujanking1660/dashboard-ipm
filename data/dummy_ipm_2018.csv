@@ -1,0 +1,515 @@
+Provinsi,Kabupaten/Kota,AHH,HLS,RLS,Pengeluaran,IPM
+Aceh,Kab. Aceh 1,70.09,12.96,7.76,10599,69.99
+Aceh,Kab. Aceh 2,68.28,11.84,7.7,9323,66.62
+Aceh,Kab. Aceh 3,70.32,14.38,8.98,12462,74.64
+Aceh,Kab. Aceh 4,68.91,12.13,6.85,10301,67.11
+Aceh,Kab. Aceh 5,68.31,12.65,8.23,10379,69.21
+Aceh,Kab. Aceh 6,69.62,12.32,7.95,9589,68.34
+Aceh,Kab. Aceh 7,68.75,13.27,7.43,10583,69.26
+Aceh,Kab. Aceh 8,70.3,12.26,7.94,10337,69.33
+Aceh,Kab. Aceh 9,70.06,12.56,8.59,11575,71.47
+Aceh,Kab. Aceh 10,67.46,11.78,7.64,9928,66.72
+Aceh,Kab. Aceh 11,69.27,12.8,8.27,9585,69.05
+Aceh,Kab. Aceh 12,70.99,13.78,9.44,13185,75.48
+Aceh,Kab. Aceh 13,69.89,13.04,7.95,9953,69.59
+Aceh,Kab. Aceh 14,71.32,12.8,8.87,12196,73.17
+Aceh,Kab. Aceh 15,68.03,12.31,6.17,8943,64.64
+Aceh,Kab. Aceh 16,67.56,11.77,7.66,8356,65.06
+Aceh,Kab. Aceh 17,70.98,12.31,8.52,11047,71.09
+Aceh,Kab. Aceh 18,68.3,11.16,6.18,9881,64.44
+Aceh,Kab. Aceh 19,69.85,12.78,7.93,10302,69.62
+Aceh,Kab. Aceh 20,67.22,11.44,7.48,8401,64.4
+Aceh,Kota Aceh 1,70.72,13.72,8.6,11229,72.68
+Aceh,Kota Aceh 2,72.96,14.85,9.47,12265,76.8
+Aceh,Kota Aceh 3,71.7,13.04,9.34,11957,73.98
+Sumatera Utara,Kab. Utara 1,69.7,13.2,8.21,9134,69.09
+Sumatera Utara,Kab. Utara 2,66.42,10.94,6.87,8244,62.52
+Sumatera Utara,Kab. Utara 3,68.34,12.6,7.06,8955,66.24
+Sumatera Utara,Kab. Utara 4,69.4,12.78,7.75,9832,68.72
+Sumatera Utara,Kab. Utara 5,71.57,13.48,7.87,13190,73.5
+Sumatera Utara,Kab. Utara 6,69.2,11.66,8.11,11045,69.04
+Sumatera Utara,Kab. Utara 7,70.79,12.4,7.96,10105,69.5
+Sumatera Utara,Kab. Utara 8,69.22,12.61,7.62,9191,67.62
+Sumatera Utara,Kab. Utara 9,68.18,12.48,7.37,9325,66.84
+Sumatera Utara,Kab. Utara 10,68.89,13.34,8.65,11533,71.74
+Sumatera Utara,Kab. Utara 11,70.19,12.58,8.4,10056,69.91
+Sumatera Utara,Kab. Utara 12,67.35,12.11,6.75,8143,63.91
+Sumatera Utara,Kab. Utara 13,69.21,12.1,7.73,9229,67.26
+Sumatera Utara,Kab. Utara 14,70.41,13.32,8.34,12108,72.55
+Sumatera Utara,Kab. Utara 15,69.77,12.76,7.48,9214,67.88
+Sumatera Utara,Kab. Utara 16,67.17,11.37,6.44,8327,62.86
+Sumatera Utara,Kab. Utara 17,70.23,13.45,7.8,9971,69.99
+Sumatera Utara,Kab. Utara 18,67.97,11.88,7.89,11571,68.86
+Sumatera Utara,Kab. Utara 19,73.01,14.3,10.02,14451,78.59
+Sumatera Utara,Kab. Utara 20,69.84,12.22,7.68,10491,68.88
+Sumatera Utara,Kab. Utara 21,67.74,12.33,7.28,8932,65.94
+Sumatera Utara,Kab. Utara 22,70.52,12.26,7.2,10614,68.73
+Sumatera Utara,Kab. Utara 23,70.17,12.68,7.58,9416,68.32
+Sumatera Utara,Kab. Utara 24,70.28,12.95,8.88,11267,72.07
+Sumatera Utara,Kab. Utara 25,68.04,12.57,7.83,9855,67.99
+Sumatera Utara,Kab. Utara 26,70.52,12.66,7.63,10458,69.57
+Sumatera Utara,Kab. Utara 27,68.72,13.06,8.59,10412,70.3
+Sumatera Utara,Kab. Utara 28,68.92,11.48,8.32,8837,66.78
+Sumatera Utara,Kab. Utara 29,67.97,12.16,7.83,8127,65.57
+Sumatera Utara,Kab. Utara 30,72.73,11.74,8.91,11750,72.4
+Sumatera Utara,Kab. Utara 31,69.45,12.55,7.11,9137,66.97
+Sumatera Utara,Kota Utara 1,70.21,15.34,9.44,12653,76.2
+Sumatera Utara,Kota Utara 2,69.6,14.17,9.15,11473,73.45
+Sumatera Utara,Kota Utara 3,70.95,15.1,9.85,11827,76.12
+Sumatera Utara,Kota Utara 4,71.01,14.05,10.2,12333,75.99
+Sumatera Utara,Kota Utara 5,73.48,13.86,10.51,11893,76.99
+Sumatera Utara,Kota Utara 6,70.69,13.52,9.85,12631,75.13
+Sumatera Utara,Kota Utara 7,70.75,13.97,8.19,10350,71.62
+Sumatera Barat,Kab. Barat 1,69.77,13.13,9.35,10509,71.86
+Sumatera Barat,Kab. Barat 2,69.57,14.04,8.92,12307,73.74
+Sumatera Barat,Kab. Barat 3,68.62,12.24,7.61,10113,67.9
+Sumatera Barat,Kab. Barat 4,70.77,12.24,8.48,9742,69.6
+Sumatera Barat,Kab. Barat 5,68.24,12.78,8.2,9804,68.7
+Sumatera Barat,Kab. Barat 6,68.3,12.23,7.23,8921,66.01
+Sumatera Barat,Kab. Barat 7,69.9,13.78,9.42,11104,73.2
+Sumatera Barat,Kab. Barat 8,70.33,13.55,8.43,10858,71.77
+Sumatera Barat,Kab. Barat 9,70.54,12.9,8.05,11167,71.02
+Sumatera Barat,Kab. Barat 10,68.87,12.61,6.96,9408,66.87
+Sumatera Barat,Kab. Barat 11,70.8,12.83,8.99,12159,73.07
+Sumatera Barat,Kab. Barat 12,70.92,12.63,8.94,11451,72.28
+Sumatera Barat,Kab. Barat 13,67.06,12.22,6.09,8672,63.68
+Sumatera Barat,Kab. Barat 14,69.39,12.61,7.74,9140,67.8
+Sumatera Barat,Kab. Barat 15,70.13,13.11,8.48,9595,70.04
+Sumatera Barat,Kota Barat 1,69.58,15.13,9.64,10677,74.18
+Sumatera Barat,Kota Barat 2,70.56,13.75,8.62,12165,73.45
+Sumatera Barat,Kota Barat 3,70.99,13.5,8.92,11780,73.47
+Sumatera Barat,Kota Barat 4,72.5,14.86,10.07,15410,79.57
+Sumatera Barat,Kota Barat 5,72.45,14.45,10.93,13544,78.87
+Sumatera Barat,Kota Barat 6,73.16,14.79,8.22,13804,76.51
+Sumatera Barat,Kota Barat 7,72.97,14.68,10.19,13866,78.73
+Riau,Kab. Riau 1,69.78,14.26,9.47,12824,75.12
+Riau,Kab. Riau 2,69.69,13.03,8.59,10763,71.05
+Riau,Kab. Riau 3,67.84,13.01,8.72,10055,69.61
+Riau,Kab. Riau 4,69.7,13.69,8.27,10063,70.66
+Riau,Kab. Riau 5,70.9,13.73,9.41,10765,73.31
+Riau,Kab. Riau 6,70.87,14.49,8.34,11507,73.46
+Riau,Kab. Riau 7,69.18,12.24,8.39,8949,67.89
+Riau,Kab. Riau 8,69.68,13.89,8.04,10020,70.53
+Riau,Kab. Riau 9,70.13,13.72,8.56,11282,72.39
+Riau,Kab. Riau 10,72.54,13.84,9.11,13084,75.82
+Riau,Kab. Riau 11,71.34,12.47,8.08,10333,70.2
+Riau,Kab. Riau 12,71.65,13.55,9.27,11641,74.12
+Riau,Kota Riau 1,72.75,14.0,10.14,12907,77.18
+Riau,Kota Riau 2,72.31,14.15,10.52,13086,77.69
+Jambi,Kab. Jambi 1,70.29,13.25,8.13,12036,72.1
+Jambi,Kab. Jambi 2,67.02,11.92,7.6,9696,66.38
+Jambi,Kab. Jambi 3,68.41,13.04,6.38,10244,67.2
+Jambi,Kab. Jambi 4,71.71,13.22,7.79,11347,71.74
+Jambi,Kab. Jambi 5,70.77,12.79,8.55,11139,71.61
+Jambi,Kab. Jambi 6,68.76,13.9,9.0,11757,72.83
+Jambi,Kab. Jambi 7,67.61,12.21,6.92,10004,66.4
+Jambi,Kab. Jambi 8,70.15,13.4,8.58,10861,71.73
+Jambi,Kab. Jambi 9,70.16,13.88,7.8,10361,70.79
+Jambi,Kab. Jambi 10,69.05,12.63,7.86,11869,70.37
+Jambi,Kab. Jambi 11,71.5,13.18,9.57,11164,73.61
+Jambi,Kota Jambi 1,71.0,13.96,9.52,12282,75.05
+Jambi,Kota Jambi 2,71.52,13.3,8.82,11994,73.56
+Sumatera Selatan,Kab. Selatan 1,67.33,13.57,8.21,11290,70.46
+Sumatera Selatan,Kab. Selatan 2,68.48,11.9,5.84,8362,63.27
+Sumatera Selatan,Kab. Selatan 3,68.22,13.45,8.35,10047,69.78
+Sumatera Selatan,Kab. Selatan 4,71.05,12.72,7.39,10602,69.71
+Sumatera Selatan,Kab. Selatan 5,68.69,12.44,8.52,11569,70.59
+Sumatera Selatan,Kab. Selatan 6,69.58,13.47,6.98,9610,68.33
+Sumatera Selatan,Kab. Selatan 7,69.36,13.17,8.5,11050,71.19
+Sumatera Selatan,Kab. Selatan 8,68.42,12.15,7.21,10801,67.83
+Sumatera Selatan,Kab. Selatan 9,71.23,13.5,8.16,12223,73.0
+Sumatera Selatan,Kab. Selatan 10,70.44,12.68,8.08,9821,69.5
+Sumatera Selatan,Kab. Selatan 11,68.26,12.12,6.28,8722,64.42
+Sumatera Selatan,Kab. Selatan 12,69.5,12.39,7.75,9433,67.95
+Sumatera Selatan,Kab. Selatan 13,66.27,11.17,7.06,8100,62.78
+Sumatera Selatan,Kab. Selatan 14,70.0,12.55,7.55,9993,68.66
+Sumatera Selatan,Kab. Selatan 15,66.6,12.76,7.0,8405,64.89
+Sumatera Selatan,Kota Selatan 1,71.94,13.13,7.56,12805,72.61
+Sumatera Selatan,Kota Selatan 2,70.01,13.91,9.88,12694,75.27
+Sumatera Selatan,Kota Selatan 3,69.86,14.21,9.03,10558,72.64
+Bengkulu,Kab. Bengkulu 1,67.9,11.97,7.09,9204,65.69
+Bengkulu,Kab. Bengkulu 2,68.59,12.64,6.45,8883,65.53
+Bengkulu,Kab. Bengkulu 3,69.22,12.85,7.42,10814,69.23
+Bengkulu,Kab. Bengkulu 4,69.65,12.16,6.96,8500,65.7
+Bengkulu,Kab. Bengkulu 5,67.34,13.43,7.97,9521,68.35
+Bengkulu,Kab. Bengkulu 6,67.92,13.35,8.26,8966,68.26
+Bengkulu,Kab. Bengkulu 7,68.18,11.7,7.11,9318,65.67
+Bengkulu,Kab. Bengkulu 8,68.33,11.73,7.11,9755,66.22
+Bengkulu,Kab. Bengkulu 9,70.28,13.52,7.72,9720,69.74
+Bengkulu,Kota Bengkulu 1,71.49,13.99,10.58,13557,77.55
+Lampung,Kab. Lampung 1,69.21,13.79,8.11,11885,71.99
+Lampung,Kab. Lampung 2,68.21,12.76,7.01,10697,68.03
+Lampung,Kab. Lampung 3,67.41,11.42,7.12,7891,63.37
+Lampung,Kab. Lampung 4,68.79,12.01,6.81,10566,67.1
+Lampung,Kab. Lampung 5,69.02,11.89,7.52,9124,66.56
+Lampung,Kab. Lampung 6,69.03,13.71,8.28,11345,71.57
+Lampung,Kab. Lampung 7,68.73,12.51,7.38,8343,65.98
+Lampung,Kab. Lampung 8,68.38,12.9,8.0,10131,68.97
+Lampung,Kab. Lampung 9,69.05,12.89,8.49,10388,70.13
+Lampung,Kab. Lampung 10,69.85,13.22,8.89,11649,72.47
+Lampung,Kab. Lampung 11,69.22,12.97,8.49,11384,71.2
+Lampung,Kab. Lampung 12,66.82,11.96,6.5,8488,63.62
+Lampung,Kab. Lampung 13,70.69,14.51,8.27,12070,73.79
+Lampung,Kota Lampung 1,72.17,14.17,9.54,12464,76.01
+Lampung,Kota Lampung 2,70.35,14.16,8.62,10854,72.62
+Kep. Bangka Belitung,Kab. Belitung 1,72.67,14.4,9.94,11583,76.19
+Kep. Bangka Belitung,Kab. Belitung 2,69.04,12.34,8.18,9701,68.5
+Kep. Bangka Belitung,Kab. Belitung 3,69.58,12.04,7.75,12335,70.21
+Kep. Bangka Belitung,Kab. Belitung 4,67.46,12.1,8.81,10016,68.59
+Kep. Bangka Belitung,Kab. Belitung 5,68.19,11.8,6.62,8860,64.65
+Kep. Bangka Belitung,Kab. Belitung 6,69.54,12.02,6.98,9814,66.97
+Kep. Bangka Belitung,Kab. Belitung 7,70.35,14.57,9.38,12520,75.37
+Kep. Riau,Kab. Riau 1,70.44,13.52,9.35,12008,73.92
+Kep. Riau,Kab. Riau 2,71.5,13.76,7.95,12020,72.97
+Kep. Riau,Kab. Riau 3,73.09,14.17,9.69,13530,77.45
+Kep. Riau,Kab. Riau 4,71.2,13.66,8.31,11551,72.78
+Kep. Riau,Kab. Riau 5,71.3,14.15,9.36,11843,74.83
+Kep. Riau,Kab. Riau 6,71.62,14.46,9.45,12616,76.03
+Kep. Riau,Kab. Riau 7,70.48,12.81,9.07,10733,71.77
+Kep. Riau,Kota Riau 1,69.79,13.51,9.21,11924,73.35
+Kep. Riau,Kota Riau 2,73.17,14.81,11.71,16089,82.19
+DKI Jakarta,Kab. Jakarta 1,72.46,14.6,9.58,12593,76.72
+DKI Jakarta,Kota Jakarta 1,73.35,15.55,11.69,16472,83.2
+DKI Jakarta,Kota Jakarta 2,75.95,17.04,12.6,18360,88.02
+DKI Jakarta,Kota Jakarta 3,74.21,15.98,10.16,16426,82.26
+DKI Jakarta,Kota Jakarta 4,77.5,16.93,12.6,18439,88.78
+Jawa Barat,Kab. Barat 1,69.78,13.38,7.89,9317,69.13
+Jawa Barat,Kab. Barat 2,70.1,13.54,8.33,10373,71.08
+Jawa Barat,Kab. Barat 3,69.72,12.18,8.08,10064,68.88
+Jawa Barat,Kab. Barat 4,68.65,12.02,8.38,9680,68.21
+Jawa Barat,Kab. Barat 5,70.44,13.55,7.28,11225,70.74
+Jawa Barat,Kab. Barat 6,70.6,13.17,7.95,9413,69.48
+Jawa Barat,Kab. Barat 7,70.84,11.99,7.33,11497,69.51
+Jawa Barat,Kab. Barat 8,69.29,13.59,8.98,10978,72.09
+Jawa Barat,Kab. Barat 9,68.21,11.81,7.18,7655,63.89
+Jawa Barat,Kab. Barat 10,70.33,13.67,8.51,9792,70.93
+Jawa Barat,Kab. Barat 11,70.85,13.24,8.95,8879,70.23
+Jawa Barat,Kab. Barat 12,67.76,12.3,6.92,9914,66.48
+Jawa Barat,Kab. Barat 13,67.97,12.91,7.12,10457,68.01
+Jawa Barat,Kab. Barat 14,71.72,14.79,9.9,12997,77.23
+Jawa Barat,Kab. Barat 15,69.72,13.31,8.94,12441,73.2
+Jawa Barat,Kab. Barat 16,67.08,12.29,8.14,9028,66.75
+Jawa Barat,Kab. Barat 17,68.73,12.98,7.87,11124,69.98
+Jawa Barat,Kab. Barat 18,69.39,13.16,9.42,11216,72.45
+Jawa Barat,Kab. Barat 19,67.98,11.88,7.12,10404,66.85
+Jawa Barat,Kab. Barat 20,68.93,12.58,7.65,10104,68.44
+Jawa Barat,Kab. Barat 21,68.89,12.88,7.3,10372,68.54
+Jawa Barat,Kab. Barat 22,68.79,13.05,8.84,10701,70.89
+Jawa Barat,Kab. Barat 23,67.96,13.37,8.85,9786,69.9
+Jawa Barat,Kab. Barat 24,70.63,14.03,8.96,11129,73.29
+Jawa Barat,Kota Barat 1,71.37,13.23,9.32,12726,74.62
+Jawa Barat,Kota Barat 2,72.46,14.52,9.75,13028,77.18
+Jawa Barat,Kota Barat 3,71.23,13.74,8.57,11778,73.38
+Jawa Barat,Kota Barat 4,71.62,12.85,10.01,11049,73.76
+Jawa Barat,Kota Barat 5,70.59,14.87,9.61,12891,76.33
+Jawa Barat,Kota Barat 6,71.97,14.59,9.78,11251,75.55
+Jawa Barat,Kota Barat 7,71.76,14.55,11.19,13556,78.92
+Jawa Barat,Kota Barat 8,74.06,14.23,11.38,14019,80.33
+Jawa Barat,Kota Barat 9,72.9,15.22,8.66,14717,78.0
+Jawa Tengah,Kab. Tengah 1,67.93,12.68,7.51,9801,67.61
+Jawa Tengah,Kab. Tengah 2,70.1,13.41,7.63,10247,69.96
+Jawa Tengah,Kab. Tengah 3,66.1,11.6,7.01,8637,63.74
+Jawa Tengah,Kab. Tengah 4,70.08,12.38,7.77,10119,68.93
+Jawa Tengah,Kab. Tengah 5,68.41,12.59,8.07,10383,69.0
+Jawa Tengah,Kab. Tengah 6,70.17,12.54,7.58,9546,68.31
+Jawa Tengah,Kab. Tengah 7,67.82,12.57,7.22,10352,67.6
+Jawa Tengah,Kab. Tengah 8,69.59,13.33,8.59,9830,70.39
+Jawa Tengah,Kab. Tengah 9,71.13,13.51,10.36,13435,76.56
+Jawa Tengah,Kab. Tengah 10,69.77,12.28,8.7,10597,70.3
+Jawa Tengah,Kab. Tengah 11,69.3,11.6,6.28,8992,64.61
+Jawa Tengah,Kab. Tengah 12,69.23,13.54,7.3,10665,69.68
+Jawa Tengah,Kab. Tengah 13,69.54,12.19,7.67,8716,66.83
+Jawa Tengah,Kab. Tengah 14,71.31,12.93,9.28,10209,72.01
+Jawa Tengah,Kab. Tengah 15,70.43,13.14,9.37,10323,72.03
+Jawa Tengah,Kab. Tengah 16,70.44,13.58,8.37,9873,70.82
+Jawa Tengah,Kab. Tengah 17,69.22,12.21,7.05,8383,65.53
+Jawa Tengah,Kab. Tengah 18,67.59,12.73,7.16,10181,67.42
+Jawa Tengah,Kab. Tengah 19,67.31,12.53,7.02,7914,64.37
+Jawa Tengah,Kab. Tengah 20,69.75,13.43,7.99,10500,70.5
+Jawa Tengah,Kab. Tengah 21,67.47,12.38,6.44,9159,65.04
+Jawa Tengah,Kab. Tengah 22,66.74,11.38,6.17,8766,62.83
+Jawa Tengah,Kab. Tengah 23,69.72,14.43,8.07,10124,71.22
+Jawa Tengah,Kab. Tengah 24,68.48,12.63,7.93,9502,68.02
+Jawa Tengah,Kab. Tengah 25,69.3,13.2,7.94,9562,69.06
+Jawa Tengah,Kab. Tengah 26,71.38,12.78,7.82,11407,71.19
+Jawa Tengah,Kab. Tengah 27,70.26,12.43,9.87,12040,73.39
+Jawa Tengah,Kab. Tengah 28,70.05,12.5,8.24,10320,69.82
+Jawa Tengah,Kab. Tengah 29,69.64,12.42,8.61,10253,69.94
+Jawa Tengah,Kab. Tengah 30,67.8,11.39,7.27,8969,65.0
+Jawa Tengah,Kota Tengah 1,75.12,15.02,9.84,14732,80.31
+Jawa Tengah,Kota Tengah 2,69.46,13.7,9.38,11997,73.65
+Jawa Tengah,Kota Tengah 3,71.54,13.7,7.58,9900,70.51
+Jawa Tengah,Kota Tengah 4,69.51,13.18,9.19,11791,72.75
+Jawa Tengah,Kota Tengah 5,71.52,13.96,9.97,10567,74.29
+Jawa Tengah,Kota Tengah 6,71.17,13.89,9.45,12248,74.96
+DI Yogyakarta,Kab. Yogyakarta 1,72.24,14.69,10.08,13485,77.97
+DI Yogyakarta,Kab. Yogyakarta 2,71.75,14.19,9.38,11821,75.1
+DI Yogyakarta,Kab. Yogyakarta 3,71.17,13.41,9.58,12232,74.61
+DI Yogyakarta,Kab. Yogyakarta 4,72.5,13.99,10.02,14061,77.76
+DI Yogyakarta,Kota Yogyakarta 1,75.79,15.85,12.35,16481,85.48
+Jawa Timur,Kab. Timur 1,70.77,13.69,9.77,12124,74.83
+Jawa Timur,Kab. Timur 2,68.92,11.41,6.77,9611,65.54
+Jawa Timur,Kab. Timur 3,69.56,13.47,7.58,11561,70.9
+Jawa Timur,Kab. Timur 4,71.14,14.02,10.13,11578,75.3
+Jawa Timur,Kab. Timur 5,69.1,11.7,7.83,9850,67.56
+Jawa Timur,Kab. Timur 6,68.02,11.29,7.83,7905,64.4
+Jawa Timur,Kab. Timur 7,69.78,11.72,7.08,9498,66.56
+Jawa Timur,Kab. Timur 8,69.03,11.83,8.82,10635,69.67
+Jawa Timur,Kab. Timur 9,69.21,12.79,6.83,10566,68.18
+Jawa Timur,Kab. Timur 10,69.11,12.32,8.03,11635,70.1
+Jawa Timur,Kab. Timur 11,70.66,13.3,7.53,9945,69.68
+Jawa Timur,Kab. Timur 12,69.46,14.31,8.32,12096,73.06
+Jawa Timur,Kab. Timur 13,70.86,15.1,10.93,11548,77.03
+Jawa Timur,Kab. Timur 14,68.1,12.69,7.61,9420,67.42
+Jawa Timur,Kab. Timur 15,68.65,11.32,7.5,9571,66.24
+Jawa Timur,Kab. Timur 16,68.49,11.85,7.69,9364,66.77
+Jawa Timur,Kab. Timur 17,69.47,13.26,7.49,10078,69.17
+Jawa Timur,Kab. Timur 18,71.9,13.35,8.62,11666,73.27
+Jawa Timur,Kab. Timur 19,68.98,12.92,8.79,10963,71.03
+Jawa Timur,Kab. Timur 20,68.73,12.37,7.15,9509,66.89
+Jawa Timur,Kab. Timur 21,67.57,11.56,6.17,9178,63.84
+Jawa Timur,Kab. Timur 22,69.58,12.7,8.49,10430,70.22
+Jawa Timur,Kab. Timur 23,69.32,12.96,8.88,12400,72.55
+Jawa Timur,Kab. Timur 24,69.38,12.71,9.37,12622,73.08
+Jawa Timur,Kab. Timur 25,67.87,12.6,8.37,9400,68.12
+Jawa Timur,Kab. Timur 26,69.12,13.07,8.06,9664,69.09
+Jawa Timur,Kab. Timur 27,66.62,12.08,7.22,9760,65.95
+Jawa Timur,Kab. Timur 28,69.58,12.92,8.34,10880,70.68
+Jawa Timur,Kab. Timur 29,69.95,14.43,8.82,11307,73.34
+Jawa Timur,Kab. Timur 30,68.56,11.68,7.85,8604,65.96
+Jawa Timur,Kab. Timur 31,68.84,12.11,7.56,9726,67.41
+Jawa Timur,Kota Timur 1,70.86,14.34,9.04,13131,75.44
+Jawa Timur,Kota Timur 2,71.38,14.2,9.64,11660,75.08
+Jawa Timur,Kota Timur 3,71.19,14.16,9.46,12862,75.74
+Jawa Timur,Kota Timur 4,71.25,13.79,8.91,13219,75.01
+Jawa Timur,Kota Timur 5,72.77,14.27,9.03,12019,75.42
+Jawa Timur,Kota Timur 6,70.31,14.79,8.69,13190,75.26
+Jawa Timur,Kota Timur 7,71.66,14.34,9.93,12463,76.37
+Banten,Kab. Banten 1,70.73,14.77,9.74,11398,75.2
+Banten,Kab. Banten 2,69.73,12.97,8.93,10415,71.1
+Banten,Kab. Banten 3,69.85,13.41,7.81,11243,70.99
+Banten,Kab. Banten 4,69.23,12.37,7.84,10415,68.89
+Banten,Kab. Banten 5,69.98,13.24,7.55,9172,68.5
+Banten,Kab. Banten 6,69.98,13.7,7.92,10576,70.88
+Banten,Kab. Banten 7,68.07,13.2,7.8,9309,68.03
+Banten,Kab. Banten 8,70.94,13.26,9.29,11526,73.42
+Banten,Kota Banten 1,72.65,14.49,9.49,13614,77.37
+Banten,Kota Banten 2,72.06,14.79,10.61,14569,79.37
+Banten,Kota Banten 3,71.3,14.09,9.86,13714,76.82
+Banten,Kota Banten 4,71.12,14.42,9.93,12622,76.31
+Bali,Kab. Bali 1,70.7,13.18,8.36,9965,70.62
+Bali,Kab. Bali 2,71.97,14.72,10.24,11411,76.34
+Bali,Kab. Bali 3,71.18,13.7,8.87,11435,73.4
+Bali,Kab. Bali 4,69.66,12.97,9.32,11557,72.57
+Bali,Kab. Bali 5,70.82,13.35,10.89,11642,75.43
+Bali,Kab. Bali 6,70.14,13.4,9.14,12034,73.42
+Bali,Kab. Bali 7,72.67,14.47,8.2,13144,75.45
+Bali,Kab. Bali 8,71.5,13.19,8.7,10790,72.23
+Nusa Tenggara Barat,Kab. Barat 1,67.29,11.76,7.12,10776,66.73
+Nusa Tenggara Barat,Kab. Barat 2,67.91,11.99,6.79,9255,65.38
+Nusa Tenggara Barat,Kab. Barat 3,66.71,11.22,6.36,9431,63.59
+Nusa Tenggara Barat,Kab. Barat 4,69.87,13.07,8.59,10101,70.53
+Nusa Tenggara Barat,Kab. Barat 5,66.04,12.05,7.29,8146,63.94
+Nusa Tenggara Barat,Kab. Barat 6,67.73,12.18,7.56,8811,65.99
+Nusa Tenggara Barat,Kab. Barat 7,69.45,12.5,8.67,10167,69.93
+Nusa Tenggara Barat,Kab. Barat 8,70.22,13.01,8.31,10060,70.26
+Nusa Tenggara Barat,Kab. Barat 9,68.5,12.17,5.17,8138,62.42
+Nusa Tenggara Barat,Kota Barat 1,68.29,12.8,9.0,10122,70.02
+Nusa Tenggara Barat,Kota Barat 2,72.71,13.96,9.87,13105,76.95
+Nusa Tenggara Timur,Kab. Timur 1,67.26,10.79,5.58,5612,57.02
+Nusa Tenggara Timur,Kab. Timur 2,66.3,11.66,5.84,7640,61.14
+Nusa Tenggara Timur,Kab. Timur 3,70.15,12.31,7.46,8323,66.49
+Nusa Tenggara Timur,Kab. Timur 4,68.83,12.52,6.55,7613,64.06
+Nusa Tenggara Timur,Kab. Timur 5,67.07,10.91,6.3,7698,61.35
+Nusa Tenggara Timur,Kab. Timur 6,67.77,12.38,7.03,8458,65.12
+Nusa Tenggara Timur,Kab. Timur 7,66.31,10.52,6.6,6309,58.92
+Nusa Tenggara Timur,Kab. Timur 8,67.02,10.73,6.2,7935,61.29
+Nusa Tenggara Timur,Kab. Timur 9,67.95,11.95,7.59,8466,65.46
+Nusa Tenggara Timur,Kab. Timur 10,64.9,11.17,6.18,5512,57.01
+Nusa Tenggara Timur,Kab. Timur 11,64.93,10.81,5.13,6279,56.69
+Nusa Tenggara Timur,Kab. Timur 12,66.68,11.92,6.38,7257,61.77
+Nusa Tenggara Timur,Kab. Timur 13,67.64,12.43,7.06,8089,64.69
+Nusa Tenggara Timur,Kab. Timur 14,65.98,11.12,6.05,6894,59.65
+Nusa Tenggara Timur,Kab. Timur 15,65.62,11.98,6.63,7508,62.02
+Nusa Tenggara Timur,Kab. Timur 16,68.15,11.46,6.5,6831,61.44
+Nusa Tenggara Timur,Kab. Timur 17,64.43,9.67,5.38,6419,55.75
+Nusa Tenggara Timur,Kab. Timur 18,66.12,11.76,6.39,8389,62.83
+Nusa Tenggara Timur,Kab. Timur 19,66.26,11.25,6.86,6280,59.95
+Nusa Tenggara Timur,Kota Timur 1,66.4,11.79,7.1,10429,66.01
+Kalimantan Barat,Kab. Barat 1,68.69,11.65,6.96,9059,65.38
+Kalimantan Barat,Kab. Barat 2,70.54,12.15,6.4,8537,65.4
+Kalimantan Barat,Kab. Barat 3,68.3,11.38,8.19,8954,66.37
+Kalimantan Barat,Kab. Barat 4,68.0,12.31,7.15,7634,64.25
+Kalimantan Barat,Kab. Barat 5,68.36,12.19,6.39,8589,64.53
+Kalimantan Barat,Kab. Barat 6,68.22,12.8,7.92,9018,67.53
+Kalimantan Barat,Kab. Barat 7,68.46,11.85,7.8,10150,67.68
+Kalimantan Barat,Kab. Barat 8,69.61,12.69,8.13,9806,69.17
+Kalimantan Barat,Kab. Barat 9,68.93,12.36,6.68,9483,66.35
+Kalimantan Barat,Kab. Barat 10,67.5,11.54,7.18,7478,63.05
+Kalimantan Barat,Kab. Barat 11,70.48,12.12,7.33,9870,68.01
+Kalimantan Barat,Kota Barat 1,70.36,13.46,9.05,12008,73.45
+Kalimantan Tengah,Kab. Tengah 1,69.1,13.08,9.02,9705,70.29
+Kalimantan Tengah,Kab. Tengah 2,70.31,13.23,7.57,11179,70.67
+Kalimantan Tengah,Kab. Tengah 3,70.52,13.36,9.09,11374,72.94
+Kalimantan Tengah,Kab. Tengah 4,67.8,12.68,6.88,9332,66.26
+Kalimantan Tengah,Kab. Tengah 5,69.11,12.35,7.57,9310,67.36
+Kalimantan Tengah,Kab. Tengah 6,74.09,14.1,9.3,12449,76.55
+Kalimantan Tengah,Kab. Tengah 7,69.34,12.1,8.06,10218,68.76
+Kalimantan Tengah,Kab. Tengah 8,68.67,12.8,8.29,9902,69.13
+Kalimantan Tengah,Kab. Tengah 9,68.62,12.91,7.8,10606,69.3
+Kalimantan Tengah,Kab. Tengah 10,71.09,13.31,7.85,11823,72.02
+Kalimantan Tengah,Kab. Tengah 11,67.46,12.27,6.87,8987,65.28
+Kalimantan Tengah,Kab. Tengah 12,69.2,11.92,8.1,9049,67.33
+Kalimantan Tengah,Kab. Tengah 13,70.24,13.11,8.6,11011,71.63
+Kalimantan Selatan,Kab. Selatan 1,68.51,13.08,7.24,9717,67.87
+Kalimantan Selatan,Kab. Selatan 2,71.73,13.84,9.95,10707,74.39
+Kalimantan Selatan,Kab. Selatan 3,66.55,12.19,7.27,8707,64.97
+Kalimantan Selatan,Kab. Selatan 4,68.09,13.33,8.28,10255,69.73
+Kalimantan Selatan,Kab. Selatan 5,69.29,13.35,8.74,10843,71.44
+Kalimantan Selatan,Kab. Selatan 6,67.98,12.81,7.87,11635,69.87
+Kalimantan Selatan,Kab. Selatan 7,70.7,13.38,7.58,9569,69.45
+Kalimantan Selatan,Kab. Selatan 8,71.48,13.7,7.97,10948,72.0
+Kalimantan Selatan,Kab. Selatan 9,67.95,12.21,7.85,10151,67.88
+Kalimantan Selatan,Kab. Selatan 10,70.08,13.91,9.74,12896,75.28
+Kalimantan Selatan,Kab. Selatan 11,67.61,12.14,6.9,9290,65.57
+Kalimantan Selatan,Kab. Selatan 12,70.57,13.64,7.69,10993,71.19
+Kalimantan Timur,Kab. Timur 1,71.41,14.88,10.03,13613,77.77
+Kalimantan Timur,Kab. Timur 2,72.3,15.98,10.74,14817,80.94
+Kalimantan Timur,Kab. Timur 3,71.13,15.08,11.02,14260,79.41
+Kalimantan Timur,Kab. Timur 4,69.24,13.23,7.85,12223,71.36
+Kalimantan Timur,Kab. Timur 5,70.89,13.44,10.48,13283,76.4
+Kalimantan Timur,Kab. Timur 6,72.31,13.33,9.71,12767,75.68
+Kalimantan Timur,Kab. Timur 7,72.36,13.65,8.83,13653,75.6
+Kalimantan Timur,Kota Timur 1,74.6,14.87,10.35,13126,79.34
+Kalimantan Timur,Kota Timur 2,74.2,14.97,10.45,13432,79.6
+Kalimantan Utara,Kab. Utara 1,70.73,13.36,7.31,9325,68.85
+Kalimantan Utara,Kab. Utara 2,66.19,11.34,6.25,8788,62.68
+Kalimantan Utara,Kab. Utara 3,69.94,13.02,7.85,10184,69.7
+Kalimantan Utara,Kab. Utara 4,68.88,13.26,7.49,9799,68.61
+Kalimantan Utara,Kab. Utara 5,65.11,11.7,7.96,9086,65.05
+Sulawesi Utara,Kab. Utara 1,70.5,13.57,8.16,9697,70.4
+Sulawesi Utara,Kab. Utara 2,70.82,13.07,9.23,10379,72.03
+Sulawesi Utara,Kab. Utara 3,69.88,13.62,7.91,11690,71.72
+Sulawesi Utara,Kab. Utara 4,70.17,12.73,7.69,11052,70.11
+Sulawesi Utara,Kab. Utara 5,69.5,11.9,7.54,10175,67.9
+Sulawesi Utara,Kab. Utara 6,68.08,12.62,9.1,10271,70.02
+Sulawesi Utara,Kab. Utara 7,69.93,12.71,8.05,10183,69.61
+Sulawesi Utara,Kab. Utara 8,68.7,12.93,7.41,10616,68.88
+Sulawesi Utara,Kab. Utara 9,68.88,13.34,8.04,10092,69.67
+Sulawesi Utara,Kab. Utara 10,68.86,13.09,7.24,9666,67.98
+Sulawesi Utara,Kab. Utara 11,70.28,13.36,8.16,10696,71.09
+Sulawesi Utara,Kota Utara 1,70.06,13.72,9.64,11158,73.53
+Sulawesi Utara,Kota Utara 2,71.32,15.12,8.89,12476,75.76
+Sulawesi Utara,Kota Utara 3,71.57,14.92,9.94,13261,77.52
+Sulawesi Utara,Kota Utara 4,70.9,12.6,8.45,10995,71.22
+Sulawesi Tengah,Kab. Tengah 1,68.35,13.04,7.38,9889,68.1
+Sulawesi Tengah,Kab. Tengah 2,66.58,12.16,7.88,9035,66.07
+Sulawesi Tengah,Kab. Tengah 3,69.65,13.93,7.75,10308,70.5
+Sulawesi Tengah,Kab. Tengah 4,68.52,12.66,8.35,9922,69.02
+Sulawesi Tengah,Kab. Tengah 5,68.58,12.35,7.29,9372,66.84
+Sulawesi Tengah,Kab. Tengah 6,67.67,12.48,6.27,9389,65.27
+Sulawesi Tengah,Kab. Tengah 7,68.35,11.19,6.32,8001,62.63
+Sulawesi Tengah,Kab. Tengah 8,68.02,11.74,7.55,11120,67.91
+Sulawesi Tengah,Kab. Tengah 9,67.83,10.88,7.82,8070,64.1
+Sulawesi Tengah,Kab. Tengah 10,67.28,12.26,8.8,10341,68.97
+Sulawesi Tengah,Kota Tengah 1,70.24,13.65,8.7,11481,72.71
+Sulawesi Selatan,Kab. Selatan 1,68.25,12.91,6.93,9311,66.75
+Sulawesi Selatan,Kab. Selatan 2,67.72,11.68,7.18,10602,66.76
+Sulawesi Selatan,Kab. Selatan 3,69.99,13.3,8.58,10665,71.37
+Sulawesi Selatan,Kab. Selatan 4,69.21,12.79,8.21,12336,71.44
+Sulawesi Selatan,Kab. Selatan 5,69.76,12.87,8.66,11203,71.41
+Sulawesi Selatan,Kab. Selatan 6,70.63,13.29,8.0,10099,70.39
+Sulawesi Selatan,Kab. Selatan 7,69.19,12.17,7.71,9271,67.35
+Sulawesi Selatan,Kab. Selatan 8,70.47,12.25,8.16,11525,70.75
+Sulawesi Selatan,Kab. Selatan 9,69.14,12.43,8.19,11029,69.92
+Sulawesi Selatan,Kab. Selatan 10,70.31,13.39,8.73,12218,73.14
+Sulawesi Selatan,Kab. Selatan 11,70.62,14.0,7.72,11127,71.76
+Sulawesi Selatan,Kab. Selatan 12,70.12,13.14,7.44,9824,69.03
+Sulawesi Selatan,Kab. Selatan 13,69.86,12.04,8.02,10608,69.24
+Sulawesi Selatan,Kab. Selatan 14,69.32,12.73,7.48,8040,66.22
+Sulawesi Selatan,Kab. Selatan 15,68.43,12.94,8.22,10680,69.82
+Sulawesi Selatan,Kab. Selatan 16,68.28,11.84,6.52,9162,64.92
+Sulawesi Selatan,Kab. Selatan 17,69.9,14.13,8.52,10261,71.69
+Sulawesi Selatan,Kota Selatan 1,72.2,14.16,8.29,12419,74.46
+Sulawesi Selatan,Kota Selatan 2,70.59,14.09,9.13,11705,74.03
+Sulawesi Selatan,Kota Selatan 3,73.13,13.69,9.15,12109,75.22
+Sulawesi Tenggara,Kab. Tenggara 1,67.89,13.73,7.28,8744,67.21
+Sulawesi Tenggara,Kab. Tenggara 2,69.15,12.66,7.7,10280,68.86
+Sulawesi Tenggara,Kab. Tenggara 3,68.75,12.64,8.0,9762,68.51
+Sulawesi Tenggara,Kab. Tenggara 4,68.34,11.58,7.8,8859,66.0
+Sulawesi Tenggara,Kab. Tenggara 5,67.6,12.28,7.44,10538,67.64
+Sulawesi Tenggara,Kab. Tenggara 6,68.41,11.85,6.6,8909,64.82
+Sulawesi Tenggara,Kab. Tenggara 7,67.73,11.31,8.19,9265,66.37
+Sulawesi Tenggara,Kab. Tenggara 8,67.08,12.86,6.76,7354,63.52
+Sulawesi Tenggara,Kab. Tenggara 9,68.59,13.08,7.11,9000,66.96
+Sulawesi Tenggara,Kab. Tenggara 10,69.8,12.86,7.72,11093,70.15
+Sulawesi Tenggara,Kab. Tenggara 11,68.29,12.18,8.12,10272,68.47
+Sulawesi Tenggara,Kab. Tenggara 12,68.59,12.63,7.76,8773,67.04
+Sulawesi Tenggara,Kota Tenggara 1,69.56,14.89,8.59,11178,73.21
+Sulawesi Tenggara,Kota Tenggara 2,70.19,12.9,9.4,10783,72.16
+Gorontalo,Kab. Gorontalo 1,67.77,12.28,7.87,8675,66.32
+Gorontalo,Kab. Gorontalo 2,67.63,12.04,6.63,8498,64.25
+Gorontalo,Kab. Gorontalo 3,68.72,12.21,7.84,9603,67.68
+Gorontalo,Kab. Gorontalo 4,69.66,12.68,7.65,9875,68.65
+Gorontalo,Kota Gorontalo 1,69.77,12.79,9.03,10972,71.57
+Sulawesi Barat,Kab. Barat 1,67.04,11.6,6.54,9243,64.21
+Sulawesi Barat,Kab. Barat 2,65.4,10.9,6.25,6576,58.94
+Sulawesi Barat,Kab. Barat 3,67.29,11.69,8.09,6647,62.93
+Sulawesi Barat,Kab. Barat 4,66.79,11.81,6.52,7243,61.86
+Maluku,Kab. Maluku 1,67.27,12.01,7.98,9238,66.59
+Maluku,Kab. Maluku 2,68.14,13.56,7.64,10066,69.02
+Maluku,Kab. Maluku 3,67.85,11.95,5.81,8003,62.58
+Maluku,Kab. Maluku 4,67.89,11.49,6.81,8606,64.13
+Maluku,Kab. Maluku 5,67.14,12.47,8.6,10242,68.78
+Maluku,Kab. Maluku 6,69.28,12.41,9.32,9213,69.52
+Maluku,Kab. Maluku 7,66.91,12.71,6.62,9365,65.58
+Maluku,Kab. Maluku 8,69.62,11.8,7.15,9231,66.38
+Maluku,Kota Maluku 1,69.18,12.64,7.95,10983,69.81
+Maluku,Kota Maluku 2,70.38,13.82,9.37,12003,74.2
+Maluku Utara,Kab. Utara 1,68.76,11.71,7.18,8243,64.8
+Maluku Utara,Kab. Utara 2,67.94,11.77,6.22,7788,62.68
+Maluku Utara,Kab. Utara 3,68.33,13.16,8.86,10788,70.88
+Maluku Utara,Kab. Utara 4,67.53,11.27,5.42,7993,61.13
+Maluku Utara,Kab. Utara 5,66.98,11.12,6.51,7053,60.91
+Maluku Utara,Kab. Utara 6,69.76,13.06,7.85,10894,70.33
+Maluku Utara,Kab. Utara 7,69.17,11.76,7.14,9594,66.51
+Maluku Utara,Kota Utara 1,70.64,13.63,8.86,10132,71.8
+Maluku Utara,Kota Utara 2,70.61,13.7,9.3,12273,74.34
+Papua Barat,Kab. Barat 1,68.15,13.35,7.56,9954,68.6
+Papua Barat,Kab. Barat 2,67.36,11.43,6.04,8477,62.66
+Papua Barat,Kab. Barat 3,64.99,10.13,6.17,7220,58.76
+Papua Barat,Kab. Barat 4,67.53,10.47,5.31,7260,59.11
+Papua Barat,Kab. Barat 5,68.95,12.31,8.78,9063,68.46
+Papua Barat,Kab. Barat 6,67.52,11.67,6.98,9159,65.0
+Papua Barat,Kab. Barat 7,68.07,12.77,7.42,8738,66.48
+Papua Barat,Kab. Barat 8,65.45,11.25,6.83,6870,60.52
+Papua Barat,Kab. Barat 9,68.98,13.07,8.03,10323,69.66
+Papua Barat,Kab. Barat 10,64.3,11.07,5.83,4939,54.98
+Papua Barat,Kota Barat 1,68.91,13.72,8.75,11609,72.31
+Papua,Kab. Papua 1,63.07,8.47,2.34,4100,44.65
+Papua,Kab. Papua 2,61.96,7.51,2.68,4100,43.53
+Papua,Kab. Papua 3,59.71,7.31,1.01,4100,39.59
+Papua,Kab. Papua 4,63.03,9.99,3.9,5114,51.16
+Papua,Kab. Papua 5,64.98,10.44,4.24,6126,54.81
+Papua,Kab. Papua 6,61.16,8.31,2.81,4100,44.5
+Papua,Kab. Papua 7,64.61,10.75,5.89,7355,59.1
+Papua,Kab. Papua 8,59.54,8.39,1.81,4100,42.46
+Papua,Kab. Papua 9,62.47,8.82,3.31,4100,46.36
+Papua,Kab. Papua 10,64.94,10.13,4.75,4996,52.98
+Papua,Kab. Papua 11,63.16,10.4,3.89,4100,49.21
+Papua,Kab. Papua 12,61.41,8.5,3.89,4100,46.42
+Papua,Kab. Papua 13,59.19,7.65,1.33,4100,40.49
+Papua,Kab. Papua 14,58.46,7.23,1.45,4100,39.83
+Papua,Kab. Papua 15,64.54,9.45,4.64,5168,52.27
+Papua,Kab. Papua 16,64.51,11.25,6.22,5981,57.85
+Papua,Kab. Papua 17,65.84,10.78,4.85,7275,58.13
+Papua,Kab. Papua 18,60.65,7.86,2.13,4100,42.65
+Papua,Kab. Papua 19,65.37,10.23,4.99,4936,53.45
+Papua,Kab. Papua 20,66.17,10.5,5.89,7321,59.45
+Papua,Kab. Papua 21,60.64,7.94,2.47,4100,43.3
+Papua,Kab. Papua 22,64.81,11.4,5.55,6022,57.38
+Papua,Kab. Papua 23,64.65,10.05,4.58,4470,51.3
+Papua,Kab. Papua 24,66.62,11.97,4.98,6673,59.11
+Papua,Kab. Papua 25,63.03,7.85,2.72,4100,44.42
+Papua,Kab. Papua 26,62.94,9.24,3.48,4100,47.28
+Papua,Kota Papua 1,65.98,11.48,6.28,7017,60.51
